@@ -1,0 +1,52 @@
+# ==========================================
+# Python Bytecode & Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# Environments & Packages
+# ==========================================
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Poetry, Pipenv, and Conda artifacts
+.cache/
+.conda/
+
+# ==========================================
+# AI/ML Specifics (Datasets & Large Weights)
+# ==========================================
+# Do not track raw data or massive model files
+data/
+datasets/
+models/
+*.h5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# ==========================================
+# OS & IDE Specifics
+# ==========================================
+# macOS
+.DS_Store
+
+# VS Code & PyCharm
+.vscode/
+.idea/
+
+# ==========================================
+# Security & Config (NEVER commit secrets!)
+# ==========================================
+.env
+*.local
